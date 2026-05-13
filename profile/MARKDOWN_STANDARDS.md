@@ -52,6 +52,8 @@ When a verification gate fails during local testing or dynamic CI integration,
 developers must consult official ruleset definitions to resolve code violations:
 
 1. **Syntax Codes (MDXXX):** For precise breakdowns of linter alerts (e.g.,
-   understanding why MD032 triggers), consult the official [markdownlint Rules Documentation](github.com).
+   understanding why MD032 triggers), consult the official
+   [markdownlint Rules Documentation](https://github.com/DavidAnson/markdownlint/blob/main/doc/Rules.md).
 2. **Link Violations (Lychee):** For handling link failure states, timeout tuning,
-   or network exclusion parameterization, consult the official [Lychee Asset Check Manual](github.com).
+   or network exclusion parameterization, consult the official
+   [Lychee Link Checker System](https://github.com/lycheeverse/lychee).

@@ -2,7 +2,9 @@
 
 ## 🎯 High-Level Vision
 
-Lorein-Nexus-Engineering acts as the **Internal Platform Engineering (IPE)** core for the Lorein ecosystem. Our mission is to standardize AI orchestration, prompt engineering protocols, and automation flows.
+Lorein-Nexus-Engineering acts as the **Internal Platform Engineering (IPE)**
+core for the Lorein ecosystem. Our mission is to standardize AI
+orchestration, prompt engineering protocols, and automation flows.
 
 ```mermaid
 graph TD
@@ -21,6 +23,9 @@ graph TD
 
 ## 🏗 Core Pillars
 
-- **Standardization:** Implementing RCTF & SMART frameworks for deterministic AI outputs.
-- **Modularity:** Submodule-based architecture for decoupled scaling and independent versioning.
-- **Automation:** AI-driven workflows integrated into enterprise-grade CI/CD pipelines.
+- **Standardization:** Implementing RCTF & SMART frameworks for deterministic
+  AI outputs.
+- **Modularity:** Submodule-based architecture for decoupled scaling and
+  independent versioning.
+- **Automation:** AI-driven workflows integrated into enterprise-grade CI/CD
+  pipelines.

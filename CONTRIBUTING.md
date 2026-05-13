@@ -4,13 +4,20 @@ Thank you for adhering to these engineering standards.
 
 ## 🌍 Language & Professional Growth Policy
 
-To ensure international collaboration and professional standards, **all technical documentation, code comments, and commit messages must be written in English.**
+To ensure international collaboration and professional standards, **all
+technical documentation, code comments, and commit messages must be written in
+English.**
 
-> 💡 **For Francophone Contributors:** View this requirement not as a limitation, but as a high-value opportunity to acquire and validate professional linguistic competencies. Mastering engineering documentation in English is a major accelerator for career growth. Use modern translation tools and tech dictionaries freely to assist you.
+> 💡 **For Francophone Contributors:** View this requirement not as a
+> limitation, but as a high-value opportunity to acquire and validate
+> professional linguistic competencies. Mastering engineering documentation in
+> English is a major accelerator for career growth. Use modern translation
+> tools and tech dictionaries freely to assist you.
 
 ## 🔄 Core Activity Cycle Workflow
 
-Every task, correction, or implementation must strictly follow this clean, traceable, and logical lifecycle before hitting the production state.
+Every task, correction, or implementation must strictly follow this clean,
+traceable, and logical lifecycle before hitting the production state.
 
 ```mermaid
 graph TD
@@ -36,5 +43,5 @@ graph TD
 
 ## 🧪 Quality Gate
 
-- All PRs must pass linting and unit tests.
-- Documentation must be updated for every feature.
+- All PRs must pass linter validation gates and unit tests.
+- Documentation matrices must be updated for every feature track.
